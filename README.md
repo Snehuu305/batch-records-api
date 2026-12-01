@@ -57,8 +57,8 @@ Base path: `/batches`
 **Prerequisites:** JDK (see `pom.xml` for the version), Maven, and MongoDB running locally on port 27017.
 
 ```bash
-git clone https://github.com/Snehuu305/marvellous-portal-api.git
-cd marvellous-portal-api
+git clone https://github.com/Snehuu305/batch-records-api.git
+cd batch-records-api
 mvn spring-boot:run
 ```
 
