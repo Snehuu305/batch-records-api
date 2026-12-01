@@ -1,4 +1,4 @@
-# Marvellous Portal API
+# Batch Records API
 
 REST API for managing batch entries, built with Spring Boot and MongoDB.
 
